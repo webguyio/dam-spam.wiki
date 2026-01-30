@@ -1,1 +1,1 @@
-$\color{#fff}{\textsf{lorem ipsum}}$
+$\color{#000}{\textsf{lorem ipsum}}$
