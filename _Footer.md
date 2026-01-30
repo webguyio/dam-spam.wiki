@@ -1,0 +1,1 @@
+If this documentation doesn't answer your question, please start a new issue (https://github.com/webguyio/dam-spam/issues) or email me (webguywork@gmail.com).
