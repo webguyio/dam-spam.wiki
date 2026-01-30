@@ -321,9 +321,9 @@ Apply spam filtering to login attempts.
 
 > **Why Not:** May interfere with programmatic login systems or mobile apps.
 
-### Block Countries
-
 ---
+
+### Block Countries
 
 #### Block Countries via Cloudflare
 
@@ -581,6 +581,8 @@ Automatically notify users via email when you approve their allow list request.
 
 Choose which CAPTCHA system to present to suspicious users instead of blocking them outright.
 
+---
+
 #### CAPTCHA Type Options
 
 - **No CAPTCHA (default)** - Block immediately without second chance
@@ -600,7 +602,9 @@ Choose which CAPTCHA system to present to suspicious users instead of blocking t
 After selecting a CAPTCHA type, you can enable it on specific WordPress forms:
 
 **Login** - Show CAPTCHA on the WordPress login page
+
 **Registration** - Display CAPTCHA on the registration form
+
 **Comment** - Display CAPTCHA on the comment form
 
 > **Why Use:** Protects specific forms from automated attacks.
@@ -611,20 +615,11 @@ After selecting a CAPTCHA type, you can enable it on specific WordPress forms:
 
 #### API Keys
 
-**Cloudflare Turnstile**
-- Site Key
-- Secret Key
-- [Get Keys from Cloudflare Dashboard](https://dash.cloudflare.com/?to=/:account/turnstile)
+**Cloudflare Turnstile** ([Get Keys](https://dash.cloudflare.com/?to=/:account/turnstile))
 
-**Google reCAPTCHA**
-- Site Key
-- Secret Key
-- [Get Keys from Google reCAPTCHA](https://www.google.com/recaptcha/admin/create)
+**Google reCAPTCHA** ([Get Keys](https://www.google.com/recaptcha/admin/create))
 
-**hCaptcha**
-- Site Key
-- Secret Key
-- [Get Keys from hCaptcha Dashboard](https://dashboard.hcaptcha.com/sites)
+**hCaptcha** ([Get Keys](https://dashboard.hcaptcha.com/sites))
 
 > **Why Use:** Required to enable Turnstile, reCAPTCHA, or hCaptcha protection.
 
@@ -781,8 +776,6 @@ Test your spam protection settings against sample data and view diagnostic infor
 ### Option Testing
 
 Test how your current settings would handle specific IP addresses, emails, usernames, subjects, and comments. Enter test data in the form fields and click "Test Options" to see which checks would trigger.
-
----
 
 **Test Fields:**
 - IP Address
@@ -969,6 +962,8 @@ Add honeypot to Divi forms.
 
 **Important:** The Ban List is different from the Block List. The Block List prevents form submissions, while the Ban List blocks access to the entire website.
 
+---
+
 #### Manual Ban List
 
 Add specific IP addresses, email addresses, or email domains to permanently ban from the entire website.
@@ -1119,9 +1114,9 @@ Dam Spam fires two WordPress action hooks:
 
 ---
 
-### Addon Integration System
+### Add-on Integration System
 
-Dam Spam supports custom spam detection through addon plugins that hook into two filters:
+Dam Spam supports custom spam detection through add-on plugins that hook into two filters:
 
 - `dam_spam_addons_block` - Runs during block checking phase
 - `dam_spam_addons_allow` - Runs during allow list checking phase
