@@ -19,7 +19,7 @@ The Summary page displays statistics about blocked spam and allows you to clear 
 
 Reset all spam blocking statistics to zero.
 
-**Why Use:** Useful for starting fresh after testing or making significant configuration changes.
+$\color{green}{\textsf{**Why Use:**}}$  Useful for starting fresh after testing or making significant configuration changes.
 
 **Why Not:** None. This only clears statistics and doesn't affect your protection settings or lists.
 
