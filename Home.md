@@ -33,9 +33,9 @@ Reset all spam blocking statistics to zero.
 
 The Protections page is where you enable or disable specific spam detection methods.
 
-### Form Checking
-
 ---
+
+### Form Checking
 
 #### Only Check Native WordPress Forms
 
@@ -85,9 +85,9 @@ Skip spam checking on WP Forms submissions.
 
 > **Why Not:** May reduce spam protection on WP Forms. Only enable if experiencing form submission issues.
 
-### Private Mode
-
 ---
+
+### Private Mode
 
 #### Users Must Be Logged in to View Site
 
@@ -97,9 +97,9 @@ Require authentication to view any part of your site.
 
 > **Why Not:** Makes your entire site inaccessible to the public, including search engines. Only use for private communities or development sites.
 
-### Prevent Lockouts
-
 ---
+
+### Prevent Lockouts
 
 #### Automatically Add Admins to Allow List
 
@@ -119,9 +119,9 @@ Verify username and password exist before running other spam checks.
 
 > **Why Not:** May interfere with 2FA plugins or custom authentication systems. Disable if experiencing 2FA failures.
 
-### Validate Requests
-
 ---
+
+### Validate Requests
 
 #### Block Missing HTTP_ACCEPT Header
 
@@ -339,9 +339,9 @@ Use Cloudflare's firewall to block entire countries.
 
 Manage IP addresses, email addresses, and user IDs that should always be allowed through spam protection.
 
-### Requests
-
 ---
+
+### Requests
 
 View and manage requests from blocked users who asked to be added to your allow list.
 
@@ -349,9 +349,9 @@ View and manage requests from blocked users who asked to be added to your allow 
 
 > **Why Not:** None. This is a manual review process.
 
-### Allow List
-
 ---
+
+### Allow List
 
 Manually add IP addresses that should bypass all spam checks.
 
@@ -359,9 +359,9 @@ Manually add IP addresses that should bypass all spam checks.
 
 > **Why Not:** Be careful not to whitelist attacker IPs. These IPs will bypass all protection.
 
-### Allow Options
-
 ---
+
+### Allow Options
 
 #### Google
 
@@ -457,9 +457,9 @@ Automatically allow specific Amazon AWS services and IPs.
 
 Manage IP addresses, email addresses, and patterns that should always be blocked.
 
-### Block List
-
 ---
+
+### Block List
 
 Add specific IP addresses or email addresses to permanently block.
 
@@ -467,9 +467,9 @@ Add specific IP addresses or email addresses to permanently block.
 
 > **Why Not:** Blocking entire email domains may block legitimate users from those domains. Be specific.
 
-### Spam Words List
-
 ---
+
+### Spam Words List
 
 Manage the list of words and phrases that trigger spam blocks.
 
@@ -477,9 +477,9 @@ Manage the list of words and phrases that trigger spam blocks.
 
 > **Why Not:** May block legitimate discussion of blocked topics. Review and customize your spam word list carefully.
 
-### URL Shortening Services List
-
 ---
+
+### URL Shortening Services List
 
 Manage which URL shortening services are blocked.
 
@@ -487,9 +487,9 @@ Manage which URL shortening services are blocked.
 
 > **Why Not:** May block legitimate users sharing shortened links. Consider which services to block carefully.
 
-### Check for URLs
-
 ---
+
+### Check for URLs
 
 Configure how many URLs are allowed in submissions before blocking.
 
@@ -497,9 +497,9 @@ Configure how many URLs are allowed in submissions before blocking.
 
 > **Why Not:** May block legitimate posts with multiple helpful links. Adjust threshold as needed.
 
-### Bad User Agents List
-
 ---
+
+### Bad User Agents List
 
 Block specific browser user agents known to be used by bots.
 
@@ -507,9 +507,9 @@ Block specific browser user agents known to be used by bots.
 
 > **Why Not:** May block legitimate browsers if user agents are too broad. Monitor for false positives.
 
-### Blocked TLDs
-
 ---
+
+### Blocked TLDs
 
 Block email addresses from specific top-level domains.
 
@@ -523,9 +523,9 @@ Block email addresses from specific top-level domains.
 
 Configure how Dam Spam responds when suspicious activity is detected.
 
-### Access Blocked Message
-
 ---
+
+### Access Blocked Message
 
 Customize the message shown to blocked users.
 
@@ -533,9 +533,9 @@ Customize the message shown to blocked users.
 
 > **Why Not:** None. This is just the message text.
 
-### Routing and Notifications
-
 ---
+
+### Routing and Notifications
 
 #### Send Blocked Users to URL
 
@@ -575,9 +575,9 @@ Automatically notify users via email when you approve their allow list request.
 
 > **Why Not:** Outgoing emails may be marked as spam. Ensure your server's email is properly configured.
 
-### CAPTCHA
-
 ---
+
+### CAPTCHA
 
 Choose which CAPTCHA system to present to suspicious users instead of blocking them outright.
 
@@ -593,6 +593,8 @@ Choose which CAPTCHA system to present to suspicious users instead of blocking t
 
 > **Why Not:** Requires API keys for Turnstile, reCAPTCHA, or hCaptcha. Adds friction to user experience.
 
+---
+
 #### Enable CAPTCHAs on Forms
 
 After selecting a CAPTCHA type, you can enable it on specific WordPress forms:
@@ -604,6 +606,8 @@ After selecting a CAPTCHA type, you can enable it on specific WordPress forms:
 > **Why Use:** Protects specific forms from automated attacks.
 
 > **Why Not:** Adds extra steps for all users on those forms. May reduce engagement.
+
+---
 
 #### API Keys
 
@@ -632,9 +636,9 @@ After selecting a CAPTCHA type, you can enable it on specific WordPress forms:
 
 Configure third-party spam detection services and API keys.
 
-### Cloudflare Integration
-
 ---
+
+### Cloudflare Integration
 
 Configure Cloudflare API access for advanced features like country blocking, ban list syncing, and cache management.
 
@@ -650,9 +654,9 @@ Configure Cloudflare API access for advanced features like country blocking, ban
 
 > **Why Not:** Requires Cloudflare account. Keep API keys secure. Global API Key has full account access.
 
-### Blacklist Checking
-
 ---
+
+### Blacklist Checking
 
 #### Check DNSBLs (like Spamhaus.org)
 
@@ -671,6 +675,8 @@ Query the Stop Forum Spam database for known spammer IPs, emails, and usernames.
 > **Why Use:** Accesses one of the largest spam databases on the internet.
 
 > **Why Not:** Requires API access. Free tier has query limits.
+
+---
 
 #### API Keys and Thresholds
 
@@ -776,6 +782,8 @@ Test your spam protection settings against sample data and view diagnostic infor
 
 Test how your current settings would handle specific IP addresses, emails, usernames, subjects, and comments. Enter test data in the form fields and click "Test Options" to see which checks would trigger.
 
+---
+
 **Test Fields:**
 - IP Address
 - Email
@@ -827,6 +835,8 @@ Scan your WordPress installation for potential security threats and vulnerabilit
 
 > **Why Not:** Scans can be resource-intensive. Run during low-traffic periods.
 
+---
+
 ## Cleanup
 
 Tools for managing users and database maintenance.
@@ -861,13 +871,15 @@ View and manage Dam Spam database options.
 
 > **Why Not:** Modifying database options directly can break plugin functionality. For advanced users only.
 
+---
+
 ## Advanced
 
 Advanced features for server-level protection and custom login forms.
 
-### Firewall Settings
-
 ---
+
+### Firewall Settings
 
 #### Server-side Security Rules
 
@@ -877,9 +889,9 @@ Add security rules to your .htaccess file for server-level protection.
 
 > **Why Not:** Incorrect .htaccess rules can break your site. Only enable if you know how to manually edit .htaccess. May conflict with other security plugins.
 
-### Login Settings
-
 ---
+
+### Login Settings
 
 #### Limit Login Attempts
 
@@ -909,9 +921,9 @@ Choose whether users can log in with username, email, or both.
 
 > **Why Not:** Changing this may confuse existing users. Username-only blocks users who only remember their email.
 
-### Honeypot Settings
-
 ---
+
+### Honeypot Settings
 
 #### Contact Form 7 Honeypot
 
@@ -951,9 +963,9 @@ Add honeypot to Divi forms.
 
 > **Why Not:** Requires Divi theme or builder installed.
 
-### Ban List Settings
-
 ---
+
+### Ban List Settings
 
 **Important:** The Ban List is different from the Block List. The Block List prevents form submissions, while the Ban List blocks access to the entire website.
 
@@ -995,9 +1007,9 @@ Remove all automatically-generated ban entries.
 
 > **Why Not:** Removes all automatic bans including legitimate blocks. Manual bans are not affected.
 
-### Shortcodes
-
 ---
+
+### Shortcodes
 
 Dam Spam provides several shortcodes for adding forms and user info to pages:
 
@@ -1011,9 +1023,9 @@ Dam Spam provides several shortcodes for adding forms and user info to pages:
 
 > **Why Not:** None. Shortcodes only display content on pages where you add them.
 
-### Export Settings
-
 ---
+
+### Export Settings
 
 Download your Dam Spam settings as a JSON file for backup or transfer to another site.
 
@@ -1021,9 +1033,9 @@ Download your Dam Spam settings as a JSON file for backup or transfer to another
 
 > **Why Not:** None. This is a backup/export feature.
 
-### Import Settings
-
 ---
+
+### Import Settings
 
 Upload a Dam Spam settings JSON file to restore configuration.
 
@@ -1031,9 +1043,9 @@ Upload a Dam Spam settings JSON file to restore configuration.
 
 > **Why Not:** Overwrites current settings. Make sure to export current settings first if you want to keep them.
 
-### Reset Settings
-
 ---
+
+### Reset Settings
 
 Reset all Dam Spam settings to defaults.
 
@@ -1047,9 +1059,9 @@ Reset all Dam Spam settings to defaults.
 
 These features work automatically in the background or integrate with WordPress in ways that don't have dedicated settings pages.
 
-### Registration IP Tracking
-
 ---
+
+### Registration IP Tracking
 
 Dam Spam automatically tracks and stores the IP address when users register, displayed in a "Signup IP" column in *WordPress Admin > Users*.
 
@@ -1057,9 +1069,9 @@ Dam Spam automatically tracks and stores the IP address when users register, dis
 
 > **Why Not:** None. IP tracking for spam prevention is a legitimate security measure.
 
-### Account Locking
-
 ---
+
+### Account Locking
 
 Dam Spam adds Lock and Unlock action links to the WordPress Users page, allowing you to quickly disable/enable user accounts.
 
@@ -1072,9 +1084,9 @@ Dam Spam adds Lock and Unlock action links to the WordPress Users page, allowing
 
 > **Why Not:** Locked users cannot log in. Make sure to communicate with legitimate users before locking their accounts.
 
-### Comment Spam Actions
-
 ---
+
+### Comment Spam Actions
 
 Dam Spam adds quick-action icons to the WordPress Comments page for checking IPs against WHOIS, Stop Forum Spam, Project Honeypot, BotScout, and reporting spam.
 
@@ -1082,9 +1094,9 @@ Dam Spam adds quick-action icons to the WordPress Comments page for checking IPs
 
 > **Why Not:** None. These are optional quick-action links.
 
-### Dashboard Widget
-
 ---
+
+### Dashboard Widget
 
 Dam Spam adds a dashboard widget showing total spammers blocked, users awaiting allow list approval, and a settings link.
 
@@ -1092,9 +1104,9 @@ Dam Spam adds a dashboard widget showing total spammers blocked, users awaiting 
 
 > **Why Not:** None. Only visible to administrators.
 
-### Action Hooks for Developers
-
 ---
+
+### Action Hooks for Developers
 
 Dam Spam fires two WordPress action hooks:
 
@@ -1105,9 +1117,9 @@ Dam Spam fires two WordPress action hooks:
 
 > **Why Not:** Requires custom code. For developers only.
 
-### Addon Integration System
-
 ---
+
+### Addon Integration System
 
 Dam Spam supports custom spam detection through addon plugins that hook into two filters:
 
