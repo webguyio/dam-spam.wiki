@@ -1,4 +1,4 @@
-# $\color{#c6ac40}{{Dam Spam Documentation}}$
+# $\color{#c6ac40}{\text{Dam Spam Documentation}}$
 
 Dam Spam is a comprehensive spam protection plugin for WordPress that blocks spam registrations, login attempts, comments, and contact form submissions through multiple layers of protection.
 
